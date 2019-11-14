@@ -47,3 +47,5 @@ curl -X POST https://[SUACONTA].faceauthentic.com.br/api/v1/Foto/delete \
   -H 'authorization: HMAC-SHA-1-SeuTOKEN...' \
   -d 'id=765'
 ```
+
+PS: Caso a foto apagada seja a principal, na próxima captura ele fará a captura novamente da imagem principal.
