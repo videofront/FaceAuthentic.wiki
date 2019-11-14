@@ -24,9 +24,23 @@ curl -X POST https://[SUACONTA].faceauthentic.com.br/api/v1/Foto/list \
 
 Retorno é um JSON contendo um Array das capturas existentes
 
+## Resetar a foto principal
+
+Caso algum aluno tenha problema com a foto principal e seja necessário resetar a foto principal a API é:
+
+```sh
+curl -X POST https://[SUACONTA].faceauthentic.com.br/api/v1/Foto/resetdefault \
+  -H 'authorization: HMAC-SHA-1-SeuTOKEN...' \
+  -d 'course=123&user=456'
+```
+
+Dois parâmetros são obrigatórios:
+* **course**: ID do curso ao qual será acessado.
+* **user**: ID do usuário que é enviado a foto.
+
 ## Deletar uma foto
 
-Na api de listagem, há o ID da foto e este ID é necessário para excluir esta foto. 
+Na api de listagem, há o ID da foto e este ID é necessário para excluir esta foto.
 
 ```sh
 curl -X POST https://[SUACONTA].faceauthentic.com.br/api/v1/Foto/delete \
