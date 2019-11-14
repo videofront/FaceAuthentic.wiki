@@ -1,11 +1,8 @@
 ## Listar as Fotos salvas de um aluno
 
-Quando uma foto é submetida, dois parâmetros são obrigatórios:
+Ao listar as capturas pode usar 4 parâmetros abaixo:
 * **course**: ID do curso ao qual será acessado.
 * **user**: ID do usuário que é enviado a foto.
-
-Além destes, opcionalmente, você pode enviar outros dois campos:
-
 * **key1** e **key2** que pode ser usado para salvar alguma informação extra para listar as fotos:
 
 ```sh
